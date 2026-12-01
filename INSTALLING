@@ -9,7 +9,8 @@ net-tools.
 HACKERS WAY
 -----------
 cd /usr/src ; tar xvzf net-tools*.tar.gz
-apt install libbluetooth-dev libselinux1-dev gettext bash kernel-headers build-essential
+Debian/Ubuntu: apt install libbluetooth-dev libselinux1-dev gettext bash kernel-headers build-essential
+openSUSE: zypper install bluez-devel libselinux-devel gettext-runtime gettext-tools bash linux-glibc-devel gcc gcc-c++ make
 less Makefile ; make config ; make ; make -n install
 sudo make install
 
